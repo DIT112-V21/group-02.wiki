@@ -1,30 +1,30 @@
 ## 1. Functional Requirements
 ```
-1.1 The software should choose a path to avoid obstacles using the sensors of the car. - Automation
+    1.1 The software should choose a path to avoid obstacles using the sensors of the car. - Automation
 
-1.2 The software will have a connection button to connect to SMCE. - Interface
+    1.2 The software will have a connection button to connect to SMCE. - Interface
 
-1.3 The car shall be able to be controlled via the mobile app. - Connection
+    1.3 The car shall be able to be controlled via the mobile app. - Connection
 
-1.4 The software shall offer the choice to control the car with a keyboard when on PC. - Interface
+    1.4 The software shall offer the choice to control the car with a keyboard when on PC. - Interface
 
-1.5 The car should be able to be controlled via a discord bot. - Connection
+    1.5 The car should be able to be controlled via a discord bot. - Connection
 
-1.6 The car shall provide the ability to speed up for a limited time during a race. - Control
+    1.6 The car shall provide the ability to speed up for a limited time during a race. - Control
 
-1.7 The software shall have a button to click to automatically park the car - Interface
+    1.7 The software shall have a button to click to automatically park the car - Interface
 
-1.8 The car shall be able to park automatically when prompted in software. - Automation
+    1.8 The car shall be able to park automatically when prompted in software. - Automation
 
-1.9 The car shall follow given directions via the mobile app. - Automation
+    1.9 The car shall follow given directions via the mobile app. - Automation
 
-1.10 The car’s speed will be adjusted according to the slope it’s driving on. - Automation
+    1.10 The car’s speed will be adjusted according to the slope it’s driving on. - Automation
 
-1.11 The software should be able to navigate the car to a specified target position. Automation
+    1.11 The software should be able to navigate the car to a specified target position. Automation
 
-1.12 The software should provide an AI that races against the user. - Automation
+    1.12 The software should provide an AI that races against the user. - Automation
 
-The software shall show a visual confirmation of the car’s condition. - Interface
+    The software shall show a visual confirmation of the car’s condition. - Interface
  ```
 
 <br>
