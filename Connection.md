@@ -10,5 +10,5 @@
 ```
 ### Non-Functional Requirements
 ```
-    The software shall have an ease of connection with SMCE.
+    2.3 The software shall have an ease of connection with SMCE.
 ```
