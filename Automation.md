@@ -1,4 +1,4 @@
-# Goals
+## Goals
 
 * Obstacle avoidance
 * Speed control
@@ -7,7 +7,7 @@
 * Goal identification
 * Path to goal
 
-## Functional Requirements
+### Functional Requirements
 ```
     1.1 The software should choose a path to avoid obstacles using the sensors of the car.
 
@@ -21,7 +21,7 @@
 
     1.12 The software should provide an AI that races against the user. 
 ```
-## Non-Functional Requirements
+### Non-Functional Requirements
 ```
 
 ```
