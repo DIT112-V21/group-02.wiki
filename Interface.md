@@ -17,5 +17,5 @@
 ```
     2.1 The software should be intuitive for the user.
 
-    2.2 The software should be visually sexy-appealing.
+    2.2 The software should be visually appealing.
 ```
