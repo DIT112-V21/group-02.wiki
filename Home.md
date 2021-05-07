@@ -39,6 +39,8 @@
     1.18 The system shall have a database to store user data such as race times - Connection
 
     1.19 The system shall have a joystick as an alternative to using keyboard to control smart-car - Interface
+    
+    1.20 The system shall have an integrated camera feed so the user can control the car directly in the web application. - Interface
  ```
 
 <br>
@@ -124,6 +126,7 @@
 
 * User interface
 * Controllers
+* Camera
 
 #### Functional Requirements
 ```
@@ -140,6 +143,8 @@
     1.16 The software shall showcase the object detection to the user
 
     1.19 The system shall have a joystick as an alternative to using keyboard to control smart-car
+
+    1.20 The system shall have an integrated camera feed so the user can control the car directly in the web application.
 ```
 #### Non-Functional Requirements
 ```
