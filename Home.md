@@ -1,10 +1,12 @@
 # Initial Setup
 
-## FILL THIS
-``` 
-FILL THIS
-```
-# FILL THIS
+## First steps: Installation
+
+blah blah
+
+## First steps: Modding the software
+
+blah blah
 
 # Software Requirements Specification
 
