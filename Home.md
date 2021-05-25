@@ -1,3 +1,11 @@
+# Initial Setup
+
+## FILL THIS
+``` 
+FILL THIS
+```
+# FILL THIS
+
 # Software Requirements Specification
 
 ## 1. Functional Requirements
