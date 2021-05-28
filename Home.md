@@ -41,6 +41,10 @@
     1.19 The system shall have a joystick as an alternative to using keyboard to control smart-car - Interface
     
     1.20 The system shall have an integrated camera feed so the user can control the car directly in the web application. - Interface
+
+    1.21 The system shall provide a map alternative to the racing that can utilize music, sounds and a health-bar. - Interface 
+
+    1.22 The system shall showcase all cars on a mini-map on the race map. - Interface 
  ```
 
 <br>
@@ -145,6 +149,10 @@
     1.19 The system shall have a joystick as an alternative to using keyboard to control smart-car
 
     1.20 The system shall have an integrated camera feed so the user can control the car directly in the web application.
+
+    1.21 The system shall provide a map alternative to the racing that can utilize music, sounds and a health-bar. - Interface 
+
+    1.22 The system shall showcase all cars on a mini-map on the race map. - Interface 
 ```
 #### Non-Functional Requirements
 ```
