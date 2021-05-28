@@ -1,13 +1,3 @@
-# Initial Setup
-
-## First steps: Installation
-
-blah blah
-
-## First steps: Modding the software
-
-blah blah
-
 # Software Requirements Specification
 
 ## 1. Functional Requirements
