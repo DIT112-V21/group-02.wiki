@@ -29,11 +29,16 @@
 ### User Stories linked to Automation Milestone
 
 3.1 As a user in easy mode, I want my car to automatically avoid obstacles so that I do not have to manually avoid them. Issue: #16 Issue: #15
+
 3.2 As a user I want my car to avoid crashing so that my car will keep its maximum condition.Issue: #15
+
 4.1 As a user, I want to be able to choose the racing difficulty, so that I can have the ability to improve. Issue: #7
+
 4.1.1 As a user , I want to be able to up the difficulty to challenge myself when I want to. Issue: #7
+
 4.2 As a user, I want to be able to boost the speed on the car, so that I can 
 gain a lead on my opponent. Issue: #9
+
 4.3 As a user, I want to be able to race against a bot, so that I can race without another player.
 
 #### Out of scope:
