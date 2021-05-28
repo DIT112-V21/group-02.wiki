@@ -30,7 +30,9 @@
     2.2 As a user, I want to see the condition of my car through a ‘health bar’ on the screen. Issue: #5
 
     2.3 As a user, I want to be able to log my credentials so that my times will be saved to the database.
+
     3.3 As a user I want to visually see the object detection so that I can avoid these objects. Issue: #58 - Out of Scope
+
     7.1 As a user I want to be able to see the emulator feed from my application to be able to control the car properly Issue: #13
 ```
 ### Out of scope
