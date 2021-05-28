@@ -34,7 +34,7 @@
     7.1 As a user I want to be able to see the emulator feed from my application to be able to control the car properly Issue: #13
 ```
 ### Out of scope
-``
+```
     7.2 As a user I want to display the path my car has driven in the environment. Issue: #59
 
     7.3 As a user I don't want to waste my time trying to go places that I can't reach within a realistic timeframe. Therefore the system should provide feedback if the position is impossible to reach in a specified amount of time. Issue: #18
