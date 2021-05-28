@@ -13,6 +13,7 @@
     2.3 The software shall have an ease of connection with SMCE.
 ```
 
+
 ### User Stories linked to Connection Milestone
 ```
     4.6 As a user I want the time for the races I've completed to be stored and showcased so I can compare and brag about it to my friends. Issue: #24
